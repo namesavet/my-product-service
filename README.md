@@ -12,7 +12,7 @@ service/                 business logic, calls repo
 repository/postgres/     talks to postgres
 handler/                 http handlers
 docs/                    swagger, gen'd by swag init
-migrations/              sql files
+dbscript/                sql files
 ```
 
 Handler doesn't touch SQL, repo doesn't touch HTTP, domain doesn't import
@@ -55,7 +55,7 @@ go run ./cmd/server
 
 Need to create the table first:
 ```bash
-psql "postgres://postgres:postgres@localhost:5432/productdb?sslmode=disable" -f migrations/001_create_products.up.sql
+psql "postgres://postgres:postgres@localhost:5432/productdb?sslmode=disable" -f dbscript/create_products_table.sql
 ```
 
 Regen swagger:
