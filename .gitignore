@@ -1,0 +1,11 @@
+# binary
+/server
+/product-service
+
+# env / secret
+.env
+config/config.local.yml
+
+# IDE
+.vscode/
+.idea/

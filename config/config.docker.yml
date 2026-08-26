@@ -1,0 +1,4 @@
+server:
+  port: "8080"
+database:
+  dsn: "postgres://postgres:postgres@db:5432/productdb?sslmode=disable"
